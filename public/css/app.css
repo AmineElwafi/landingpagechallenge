@@ -81,15 +81,117 @@ button{
 .all-people{
     display: flex;
     align-items: center;
+    text-align: center;
+    justify-content: space-evenly;
+    
+
+}
+
+.all-people > .testi-one > p {
+    padding-bottom: 9vh;
+    padding-top: 9vh;
+    font-family: "Roboto", sans-serif; 
+    color:rgb(11, 5, 76);
+}
+
+.testi-one{
+    display: flex;
+    flex-direction: column;
+    gap: 9Vh;
+}
+.fixing-gap
+{
+    display: flex;
+    flex-direction: column;
     justify-content: space-between;
-    gap: 2rem;
-    margin: 2vw;
+    align-items: center;
+    gap: 4vh;
+
 
 }
-.testi-one >img {
+.job {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 2vh;
+    margin-bottom: 9vh;
+
+    
+}
+.testi-one > .fixing-gap>img {
     border-radius: 50%;
-    width: 10vw;
-
+    width: 9vw;
+}
+.image{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
 
 }
+.image > img {
+    width: 100%;
+    height:100% ;
+}
 
+
+/* footer{
+    background-color: #90d4c5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.gapspace{
+    display: flex;
+    flex-direction: column;
+    gap: 9vh;
+    }
+    .links{
+        display: flex;
+        justify-content: space-evenly;
+        }
+        .links >a{
+            text-decoration: none;
+            color: #125c4c;
+            font-size: large;
+            }
+            .icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3vw;
+    } */
+    
+    #logo{
+        width: 10vw;
+        fill: #2a7362;
+    }
+
+footer{
+    background-color: #90d4c5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 9vh;
+    padding: 9vh 0;
+    
+}
+.gapspace{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5vh;
+}
+.links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4vw;
+}
+.links>a{
+    text-decoration: none;
+    color: #2a7362;
+}
+.icons{
+    display: flex;
+    gap: 2vw;
+}
