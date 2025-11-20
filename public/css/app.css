@@ -3,6 +3,11 @@
     margin: 0;
 }
 
+h1{
+    font-family: "Bai Jamjuree", sans-serif;
+}
+
+/* font-family: "Roboto", sans-serif; */
 .hero {
     background-image: url(../img/tsiwrat/desktop/image-header.jpg);
     background-size: cover;
