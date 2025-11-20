@@ -65,3 +65,31 @@ button{
     left: 50%;
     transform: translate(-50%, -50%);
 }
+
+/* ! to remove  */
+/* 
+.testimonials{
+    background-color: aqua;
+} */
+.title{
+    /* just to know where we are  */
+    /* background-color: beige; */
+    text-align: center;
+    padding-top:10rem ;
+    padding-bottom: 4rem;
+}
+.all-people{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    margin: 2vw;
+
+}
+.testi-one >img {
+    border-radius: 50%;
+    width: 10vw;
+
+
+}
+
