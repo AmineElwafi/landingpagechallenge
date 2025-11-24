@@ -2,7 +2,6 @@
     padding: 0;
     margin: 0;
 }
-
 h1 {
     font-family: "Bai Jamjuree", sans-serif;
 }
@@ -200,13 +199,6 @@ button:active {
     color: #0b4260;
 }
 
-
-
-/* ! to remove  */
-/* 
-.testimonials{
-    background-color: aqua;
-} */
 .title{
     /* just to know where we are  */
     /* background-color: beige; */
@@ -214,7 +206,7 @@ button:active {
     padding-top:5rem ;
     padding-bottom: 4rem;
     color: rgb(182, 182, 182);
-    letter-spacing: ;
+    
 }
 .all-people{
     display: flex;
@@ -273,39 +265,11 @@ button:active {
     width: 100%;
     height:100% ;
 }
-
-
-/* footer{
-    background-color: #90d4c5;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
-.gapspace{
-    display: flex;
-    flex-direction: column;
-    gap: 9vh;
-    }
-    .links{
-        display: flex;
-        justify-content: space-evenly;
-        }
-        .links >a{
-            text-decoration: none;
-            color: #125c4c;
-            font-size: large;
-            }
-            .icons{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 3vw;
-    } */
     
-    #logo{
-        width: 10vw;
-        fill: #2a7362;
-    }
+#logo{
+    width: 10vw;
+    fill: #2a7362;
+}
 
 footer{
     background-color: #90d4c5;
@@ -323,6 +287,15 @@ footer{
     align-items: center;
     gap: 5vh;
 }
+/* le code li hbasst bach n9at limage  */
+.gapspace > img {
+    filter: invert(26%) sepia(9%) saturate(1516%) hue-rotate(122deg) brightness(92%) contrast(88%);
+
+
+}
+
+
+
 .links{
     display: flex;
     justify-content: center;
@@ -351,4 +324,18 @@ footer{
 
 .icons > svg:active{
     color: white;
+}
+
+
+@media (max-width:430px) {
+    .all-people
+{
+    flex-direction: column;
+    gap: 8vh;
+}
+.image{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+    
 }
